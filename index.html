@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Snack Bucket | Live Kitchen Pizza</title>
+    <meta name="description"
+        content="The Snack Bucket - Lord Pizza in Town. Since 2010. Offering premium Pizza, Fast Food, and Pakistani BBQ.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Snack Basket<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+            <a href="https://wa.me/923176979797" class="nav-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Order Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('WhatsApp Image 2026-03-03 at 10.27.17 AM.jpeg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <p class="subtitle">Lord Pizza in Town - Since 2010</p>
+            <h1>Welcome to <br><span>The Snack Bucket</span></h1>
+            <p class="description">Live Kitchen Pizza & Premium Fast Food! Fast FREE Home Delivery across town.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">View Full Menu</a>
+                <a href="tel:03176979797" class="btn btn-secondary">
+                    <i class="fas fa-phone-alt"></i> Call Us
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full Menu Section with Categories -->
+    <section class="menu-section" id="menu">
+        <div class="container section-header animate-on-scroll">
+            <h2>Our <span>Menu Categories</span></h2>
+            <p>Explore our wide variety of delicious meals, from fiery fast food to authentic Pakistani BBQ.</p>
+        </div>
+
+        <div class="container animate-on-scroll">
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="openMenu(event, 'FastFood')">Fast Food</button>
+                <button class="tab-btn" onclick="openMenu(event, 'Pizza')">SB Pizza</button>
+                <button class="tab-btn" onclick="openMenu(event, 'BBQ')">Pakistani & BBQ</button>
+                <button class="tab-btn" onclick="openMenu(event, 'Deals')">Deals</button>
+            </div>
+
+            <!-- Tab Content: Fast Food -->
+            <div id="FastFood" class="menu-content tab-active">
+                <div class="menu-grid">
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.17 AM (1).jpeg" alt="Fast Food" loading="lazy">
+                        <div class="card-info">
+                            <h3>Burgers & Shawarma</h3>
+                            <p>Zinger Burger, Petty Burger, Chicken Shawarma, Zinger Paratha</p>
+                            <span class="price-tag">Starting Rs. 220/-</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.18 AM.jpeg" alt="Wings" loading="lazy">
+                        <div class="card-info">
+                            <h3>Crispy & Spicy Wings</h3>
+                            <p>Oven Baked Wings, Bar B.Q Wings, Malai Boti Wings, Hot Shots</p>
+                            <span class="price-tag">Starting Rs. 250/-</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.19 AM (1).jpeg" alt="Fries" loading="lazy">
+                        <div class="card-info">
+                            <h3>Loaded Fries</h3>
+                            <p>Pizza Fries, SB Mayo Fries, Masala Fries</p>
+                            <span class="price-tag">Starting Rs. 180/-</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.17 AM (2).jpeg" alt="Sandwich" loading="lazy">
+                        <div class="card-info">
+                            <h3>Sandwiches & Pasta</h3>
+                            <p>SB Sp. Sandwich, Flaming Pasta, Creamy Pasta</p>
+                            <span class="price-tag">Starting Rs. 400/-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Pizza -->
+            <div id="Pizza" class="menu-content fade">
+                <div class="menu-grid">
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.18 AM (1).jpeg" alt="Pizza" loading="lazy">
+                        <div class="card-info">
+                            <h3>Regular Pizza</h3>
+                            <p>Chicken Tikka, Fajita, Euro, Cheese Lover</p>
+                            <span class="price-tag">S:450 | M:900 | L:1300</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.19 AM.jpeg" alt="Special Pizza" loading="lazy">
+                        <div class="card-info">
+                            <h3>SB Special Pizza</h3>
+                            <p>SB Special, Bonfire, Super Supreme</p>
+                            <span class="price-tag">S:500 | M:1000 | L:1450</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.18 AM (1).jpeg" alt="Crust Pizza" loading="lazy">
+                        <div class="card-info">
+                            <h3>Stuffer Crust</h3>
+                            <p>Kabab Stuffer, Cheese Stuffer</p>
+                            <span class="price-tag">S:650 | M:1250 | L:1700</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.19 AM.jpeg" alt="Malai Boti Pizza" loading="lazy">
+                        <div class="card-info">
+                            <h3>Malai Boti & Behari</h3>
+                            <p>Authentic local flavor pizza toppings!</p>
+                            <span class="price-tag">S:600 | M:1100 | L:1650</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: BBQ -->
+            <div id="BBQ" class="menu-content fade">
+                <div class="menu-grid">
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.18 AM (2).jpeg" alt="Karahi" loading="lazy">
+                        <div class="card-info">
+                            <h3>Pakistani Karahi & Handi</h3>
+                            <p>Chicken But Karahi, White Handi, Makhani Karahi</p>
+                            <span class="price-tag">Half:900 | Full:1700</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.17 AM (1).jpeg" alt="BBQ" loading="lazy">
+                        <div class="card-info">
+                            <h3>BBQ Tonight</h3>
+                            <p>Chargha Malai, Tikka Boti, Malai Boti, Chicken Kabab</p>
+                            <span class="price-tag">Items from Rs. 180/-</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.17 AM (2).jpeg" alt="Grill Fish" loading="lazy">
+                        <div class="card-info">
+                            <h3>Grill Fish & Pulao</h3>
+                            <p>Fish Half/Full Kg, Chicken Biryani, Afghani Pulao</p>
+                            <span class="price-tag">Starting Rs. 300/-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Deals -->
+            <div id="Deals" class="menu-content fade">
+                <div class="menu-grid">
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.19 AM (1).jpeg" alt="Family Deals" loading="lazy">
+                        <div class="card-info">
+                            <h3>Family Deals</h3>
+                            <p>Combo of Large Pizzas & Drinks. Perfect for sharing!</p>
+                            <span class="price-tag">Starting Rs. 1270/-</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.18 AM.jpeg" alt="Snack Bucket Deals"
+                            loading="lazy">
+                        <div class="card-info">
+                            <h3>Snack Bucket Special</h3>
+                            <p>Burger Deals, Wings Combos, Lunch Deals (1pm-3pm)</p>
+                            <span class="price-tag">Hot Deals from Rs. 460/-</span>
+                        </div>
+                    </div>
+                    <div class="menu-card category-card">
+                        <img src="WhatsApp Image 2026-03-03 at 10.27.19 AM.jpeg" alt="Platters" loading="lazy">
+                        <div class="card-info">
+                            <h3>Combo Platters</h3>
+                            <p>BBQ & Pasta Platters (1 to 6 Person Sharing)</p>
+                            <span class="price-tag">Starting Rs. 650/-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location and Contact Section -->
+    <section class="visit-us" id="location">
+        <div class="container animate-on-scroll">
+            <div class="visit-grid">
+                <div class="visit-info glass-panel">
+                    <h2>Location & Contact</h2>
+                    <p class="section-desc">We offer Free Home Delivery. Enjoy Lord Pizza in Town from the comfort of
+                        your home or visit us!</p>
+
+                    <div class="info-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>AWAN CHOWK, G.M. ABAD, FAISALABAD</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Order / Delivery Help lines</h4>
+                            <p>0317-6979797</p>
+                            <p>0329-5000410</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block contact-highlight">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>Complain Number / WhatsApp</h4>
+                            <a href="https://wa.me/923333111674" target="_blank">0333-3111674</a>
+                        </div>
+                    </div>
+
+                    <a href="tel:03176979797" class="btn btn-primary full-width">
+                        Call for Free Delivery!
+                    </a>
+                </div>
+
+                <div class="visit-map glass-panel">
+                    <!-- Google Maps Iframe Placeholder to Faisalabad -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108990.58983804799!2d73.00318048281358!3d31.431201287964094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x392242a895a55ca9%3A0xdec58f88932671c6!2sFaisalabad%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1683000000000!5m2!1sen!2s"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="brand">
+                <h2>The Snack Bucket<span>.</span></h2>
+                <p>Lord Pizza in Town - Live Kitchen Pizza</p>
+            </div>
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/923176979797" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 The Snack Bucket. Awan Chowk, GM Abad Faisalabad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923176979797" class="floating-wa" target="_blank" aria-label="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
